@@ -1,0 +1,25 @@
+{
+  "name": "movie-review-platform-server",
+  "version": "1.0.0",
+  "description": "Node.js backend for Movie Review Platform (Lab 2)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "firebase",
+    "react",
+    "backend"
+  ],
+  "author": "nam5",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
